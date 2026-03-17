@@ -1,0 +1,30 @@
+.one{
+    background-color: yellow;
+    color: red;
+    font-size: xx-large;
+font-style: initial;
+    font-weight: 700;
+
+}
+.two{
+    background-color: rgb(0, 81, 255);
+
+    font: optional;
+}
+.three{
+
+    background-color: orange;
+}
+body{
+    margin: 100px;
+    border: solid black 4px;
+    background-position: center center;
+    background-image: url("./css.jpg");
+    padding: 20px;
+    border: 50px solid black;
+    margin: 10px;
+    
+}
+#one{
+    background-color: black;
+}
