@@ -1,0 +1,34 @@
+.container{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    border: 15px solid rgba(0, 0, 0, 0.678);
+    height: 90vh;
+   gap: 10px;
+    
+.box{
+    width: 150px;
+    height: 150px;
+    font-size: 8em;
+    text-align: center;
+    border-radius: 15px;
+
+}
+    #box1{
+    background-color: rgb(255, 254, 192);
+    align-self: center;
+}
+    #box2{
+    background-color: rgb(255, 0, 21);
+
+}
+    #box3{
+    background-color: greenyellow;
+
+    }
+    #box4{
+    background-color: blue;
+
+}
+    
+}
